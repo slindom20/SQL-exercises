@@ -1,1 +1,1 @@
-SQL exercices completed
+SQL exercises completed
